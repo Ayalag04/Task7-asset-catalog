@@ -111,6 +111,14 @@
     {
       "path": "test_watch\\test58.txt",
       "hash": "57e228641a884add7e24793c2da17002cd06ce2dc64ae9902bf92a9098e4b246"
+    },
+    {
+      "path": "test_watch\\example12.txt",
+      "hash": "494b44a8f38b0fcaf24ac08d3007996608020ccfcc5cc9bda365bbf6e4b350be"
+    },
+    {
+      "path": "test_watch\\example50.txt",
+      "hash": "c0f316212c8b0495c3a0f9a33c42d6b60026ec5771f97e5c7428ceb9fee0626c"
     }
   ]
 }
